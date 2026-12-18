@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>WATT AI</title>
+    <language>zh-CN</language>
+    <item>
+      <title>0.1.1</title>
+      <pubDate>Fri, 18 Dec 2026 02:35:00 GMT</pubDate>
+      <sparkle:version>0.1.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description>修复 TrainingPeaks 登录后立即提示过期的问题。登录失效时暂停自动同步，重新登录后恢复。恢复应用内更新检查。加入 WATT AI 开场动画，支持点击或 Esc 跳过，点左上角 W 可重播。</description>
+      <enclosure url="https://github.com/RetiredStrongMan/watt-ai-releases/releases/download/v0.1.1/WATT-AI-0.1.1-arm64.dmg" length="406714234" type="application/octet-stream" sparkle:edSignature="BOxZNt9C6T/rtzBjwmXBXEiLtGFVIbVq2ZWWAP2008543qqIykF1LAq5BYiKHuvIxTGIV1W/79B2vLp25OFlCg==" />
+    </item>
+  </channel>
+</rss>
